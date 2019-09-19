@@ -12,4 +12,4 @@ O projeto passará por 4 entregas, cada um em datas distintas e que devem ter um
   * Alocar produto
   * Alterar quantia de produto.
 
-A entrega um teve pouco foco no Front-End.
+A entrega 01 teve pouco foco no Front-End.
