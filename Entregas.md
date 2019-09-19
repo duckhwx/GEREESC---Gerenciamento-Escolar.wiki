@@ -13,3 +13,9 @@ O projeto passará por 4 entregas, cada um em datas distintas e que devem ter um
   * Alterar quantia de produto.
 
 A entrega 01 teve pouco foco no Front-End.
+
+***
+
+## Entrega 02 - 18/09/2019
+
+* 
