@@ -8,9 +8,9 @@ Branch principal onde terá as estregas do software.
 
 ## develop
 
-***
-
 Branch de desenvolvimento geral que fica logo abaixo da branch master, esta terá armazenado todas as outras branches e nela será feita a verificação para ver se tudo funciona, apos isso os documentos dessa branch mesclados com a branch master.
+
+***
 
 ## login
 
