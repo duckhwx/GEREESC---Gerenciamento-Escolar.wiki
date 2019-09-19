@@ -35,3 +35,17 @@ Um Framework do javascript que auxilia na criação de calendários dinâmicos, 
 JQuery auxilia em usar as funções javascript de interação com a página e também auxilia no uso do Ajax, estes foram selecionados pois é trabalhado em cima destes Frameworks.
 
 ***
+
+# IDE
+
+### NetBeans
+
+NetBeans é uma das melhores IDE's existentes, esta automatiza muito o uso do git, também possui um ótimo ambiente para desenvolvimento permitindo varias linguagens e interações com o banco de dados.
+
+***
+
+# Método de Desenvolvimento
+
+Todo o sistema será feito no método de programação estruturada e se utilizando das funções mysqli do php para fazer as requisições ao banco de dados.
+
+***
