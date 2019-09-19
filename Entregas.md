@@ -5,11 +5,11 @@ O projeto passará por 4 entregas, cada um em datas distintas e que devem ter um
 * Página inicial de login e verificação.
 * Foco nas Páginas do Secretário da Educação.
 * CRUD's:
-* * Secretário da Escola.
-* * Nutricionista.
-* * Escola.
+ * Secretário da Escola.
+ * Nutricionista.
+ * Escola.
 * Estoque com as funcionalidades:
-* * Alocar produto
-* * Alterar quantia de produto.
+ * Alocar produto
+ * Alterar quantia de produto.
 
 A entrega um teve pouco foco no Front-End.
