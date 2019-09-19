@@ -12,9 +12,13 @@ Para a linguagem Back-End Optou-se em usar o PHP, para lidar com as requisiçõe
 
 Javascript foi selecionado por seus Frameworks que auxiliariam em requisições assíncronas com AJAX e a geração do calendário com o FullCalendar.
 
+***
+
 ## Banco de Dados
 
 ### MySQL
+
+***
 
 ## FrameWorks
 
@@ -29,3 +33,5 @@ Um Framework do javascript que auxilia na criação de calendários dinâmicos, 
 ### JQuery e Ajax
 
 JQuery auxilia em usar as funções javascript de interação com a página e também auxilia no uso do Ajax, estes foram selecionados pois é trabalhado em cima destes Frameworks.
+
+***
