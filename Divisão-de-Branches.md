@@ -1,5 +1,7 @@
 Todo o projeto é estruturado em diversas branches no git para facilitar no desenvolvimento em grupo e dividir as funções.
 
+att: Devido a problemas de conflitos atualmente se usa apenas as branch's develop e master.
+
 ## master
 
 Branch principal onde terá as estregas do software.
