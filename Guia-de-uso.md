@@ -1,3 +1,3 @@
 aaaaaa 
 
-https://imgur.com/2DiqeYe
+https://i.imgur.com/2DiqeYe.png
